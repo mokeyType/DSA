@@ -1,28 +1,27 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<char>st;
+        stack<char> st;
 
-        for(auto c : s){
-            if(st.empty()){
+        for (auto c : s) {
+            if (st.empty()) {
                 st.push(c);
-            }
-            else{
+            } else {
                 int a = st.top() - 97;
                 int b = c - 97;
-            
-                if(abs(a-b) == 1 || a == 25 && b == 0 || a == 0 && b == 25){
+
+                if (abs(a - b) == 1 || abs(a - b) == 25) {
                     st.pop();
-                }
-                else st.push(c);
+                } else
+                    st.push(c);
             }
         }
         string ans;
-        while(!st.empty()){
+        while (!st.empty()) {
             ans.push_back(st.top());
             st.pop();
         }
-        reverse(ans.begin(),ans.end());
+        reverse(ans.begin(), ans.end());
         return ans;
     }
 };
