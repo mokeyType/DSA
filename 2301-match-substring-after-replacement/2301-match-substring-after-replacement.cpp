@@ -7,6 +7,7 @@ public:
         }
 
         for(int i = 0;i<s.size();i++){
+            if(i+sub.size()> s.size()) break;
             if(sub[0] == s[i] || mp[sub[0]].count(s[i])){
                 int j = 0;
                 int ind = i;
