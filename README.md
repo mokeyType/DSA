@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/mokeyType/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/mokeyType/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mokeyType/DSA/tree/master/2301-match-substring-after-replacement) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/mokeyType/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/mokeyType/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Math
 |  |
 | ------- |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mokeyType/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/mokeyType/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Topological Sort
@@ -117,10 +120,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/mokeyType/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mokeyType/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/mokeyType/DSA/tree/master/2256-minimum-average-difference) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## String Matching
 |  |
 | ------- |
@@ -137,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/mokeyType/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
