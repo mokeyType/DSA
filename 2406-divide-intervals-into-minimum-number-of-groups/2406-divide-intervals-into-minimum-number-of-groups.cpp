@@ -1,23 +1,22 @@
 class Solution {
 public:
     int minGroups(vector<vector<int>>& intervals) {
-        int maxi = INT_MIN;
-        for(auto it : intervals) maxi = max(it[1],maxi);
+        vector<pair<int,int>> events;
 
-        vector<int>line(maxi+2,0);
-
-        for(auto it : intervals){
-            line[it[0]]++;
-            line[it[1]+1]--;
-
+        for(auto &it : intervals) {
+            events.push_back({it[0], 1});
+            events.push_back({it[1] + 1, -1});
         }
 
-        int ans = INT_MIN;
-        int sum = 0;
-        for(int i = 0;i<line.size();i++){
-            sum+=line[i];
-            ans = max(sum,ans);
+        sort(events.begin(), events.end());
+
+        int sum = 0, ans = 0;
+
+        for(auto &it : events) {
+            sum += it.second;
+            ans = max(ans, sum);
         }
+
         return ans;
     }
 };
