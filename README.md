@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/mokeyType/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mokeyType/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mokeyType/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,10 +60,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/mokeyType/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/mokeyType/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mokeyType/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/mokeyType/DSA/tree/master/1201-ugly-number-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mokeyType/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -124,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/mokeyType/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mokeyType/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/mokeyType/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mokeyType/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
