@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/mokeyType/DSA/tree/master/0229-majority-element-ii) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/mokeyType/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/mokeyType/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/mokeyType/DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [1201-ugly-number-iii](https://github.com/mokeyType/DSA/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -194,4 +196,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/mokeyType/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Segment Tree
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Merge Sort
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Ordered Set
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Treap
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 <!---LeetCode Topics End-->
