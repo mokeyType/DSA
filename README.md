@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/mokeyType/DSA/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/mokeyType/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [1201-ugly-number-iii](https://github.com/mokeyType/DSA/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
@@ -247,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mokeyType/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mokeyType/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
